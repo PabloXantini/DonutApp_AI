@@ -1,6 +1,6 @@
-# donut_app_ai
+# DonutApp_AI
 
-A new Flutter project.
+Vibecoded with Antigravity from DonutApp
 
 ## Getting Started
 
